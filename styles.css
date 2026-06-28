@@ -1,0 +1,506 @@
+ html {
+    scroll-behavior: smooth;
+    .testi-sec 
+    background-color: #250156;
+}
+
+.testi-sec .line-l {
+    width: 30px;
+    height: 1.5px;
+    background: linear-gradient(to right, transparent, #ffffff);
+}
+
+.testi-sec .line-r {
+    width: 30px;
+    height: 1.5px;
+    background: linear-gradient(to left, transparent, #ffffff);
+}
+
+.testi-sec .testi-badge {
+    color: #6200EA;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.testi-sec .testi-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.testi-sec .testi-desc {
+    max-width: 550px;
+    font-size: 0.95rem;
+}
+
+.my-carousel {
+    max-width: 850px;
+}
+
+.my-dots {
+    bottom: -50px;
+}
+
+.my-dots .dot {
+    width: 10px;
+    height: 10px;
+}
+
+.rate-txt {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.client-thumb {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.my-carousel .side-btn {
+    width: 5%;
+}
+
+.testi-scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.testi-scroll-item {
+    flex: 0 0 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    display: inline-block;
+    vertical-align: top;
+    white-space: normal;
+}
+
+@media (min-width: 992px) {
+    
+        flex: 0 0 70%;
+    }
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+    background-color: #fafafa;
+}
+
+.navbar-nav .nav-link-active {
+    color: #000000 !important;
+    font-weight: 600;
+    border-bottom: 2px solid #0d6efd;
+    padding-bottom: 4px;
+    margin-right: 8px;
+    margin-left: 8px;
+}
+.hero-section {
+    background-color: #350878f7  
+}
+    padding: 80px 0;
+
+}
+
+.hero-section .hero-title {
+    font-size: 4rem;
+}
+
+.hero-section .hero-desc {
+    max-width: 650px;
+    font-size: 1.5rem;
+}
+
+.hero-section .search-box {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    max-width: 850px;
+}
+
+.hero-section .btn-search {
+    background-color: #7F27FF;
+    border: none;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+.hero-section .btn-search:hover {
+    background-color: #651bcf;
+}
+.section-header .section-subtitle {
+    color: #7F27FF;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.section-header .section-desc {
+    max-width: 550px;
+    font-size: 0.95rem;
+}
+
+.property-card .card-thumb {
+    height: 230px;
+    object-fit: cover;
+}
+
+.property-card .badge-custom {
+    background-color: #7F27FF;
+    font-size: 15px;
+}
+
+.property-card .badge-status-new {
+    font-size: 18px;
+}
+
+.property-card .badge-status-drop {
+    font-size: 18px;
+}
+
+.property-card .btn-fav {
+    width: 32px;
+    height: 32px;
+}
+
+.property-card .photo-count {
+    font-size: 18px;
+}
+
+.property-card .photo-count-sm {
+    font-size: 11px;
+}
+
+.property-card .price-text {
+    color: #7F27FF;
+}
+
+.property-card .old-price {
+    font-size: 15px;
+}
+
+.property-card .card-title-text {
+    font-size: 1.1rem;
+}
+
+.property-card .agent-avatar {
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+}
+
+.property-card .btn-tour {
+    background-color: rgba(127, 39, 255, 0.08);
+    color: #7F27FF;
+    font-size: 15px;
+    border: none;
+}
+
+.property-card .btn-tour:hover {
+    background-color: rgba(127, 39, 255, 0.2);
+}
+
+.btn-view-all {
+    background-color: #7F27FF;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.btn-view-all:hover {
+    background-color: #651bcf;
+}
+.services-header .subtitle-container .line-left {
+    width: 40px;
+    height: 1.5px;
+    background: linear-gradient(to right, transparent, #7F27FF);
+}
+
+.services-header .subtitle-container .line-right {
+    width: 50px;
+    height: 1.5px;
+    background: linear-gradient(to left, transparent, #7F27FF);
+}
+
+.services-header .services-subtitle {
+    color: #7F27FF;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.services-header .services-title {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.services-header .services-desc {
+    max-width: 550px;
+    font-size: 0.95rem;
+}
+
+#services .custom-tab-btn {
+    border: 1px solid #dee2e6;
+    color: #6c757d;
+    background-color: #ffffff;
+}
+
+#services .custom-tab-btn.active {
+    background-color: #7F27FF;
+    color: #ffffff;
+    border-color: #7F27FF;
+}
+
+#services .section-main-title {
+    color: #1A0B2E;
+    font-size: 1.8rem;
+}
+
+#services .section-main-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+#services .icon-box {
+    background-color: rgba(127, 39, 255, 0.08);
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+#services .icon-box i {
+    color: #7F27FF;
+}
+
+#services .sub-feature-title {
+    font-size: 1rem;
+    color: #1A0B2E;
+}
+
+#services .btn-start-search {
+    background-color: #7F27FF;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#services .btn-start-search:hover {
+    background-color: #651bcf;
+}
+
+#services .family-img {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+}
+
+#services .badge-success-rate {
+    width: 140px;
+}
+
+#services .badge-success-rate .rate-number {
+    color: #7F27FF;
+    font-size: 1.5rem;
+}
+.testi-sec {
+    background-color: #250156;
+}
+
+.testi-sec .line-l {
+    width: 30px;
+    height: 1.5px;
+    background: linear-gradient(to right, transparent, #ffffff);
+}
+
+.testi-sec .line-r {
+    width: 30px;
+    height: 1.5px;
+    background: linear-gradient(to left, transparent, #ffffff);
+}
+
+.testi-sec .testi-badge {
+    color: #6200EA;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.testi-sec .testi-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.testi-sec .testi-desc {
+    max-width: 550px;
+    font-size: 0.95rem;
+}
+
+.my-carousel {
+    max-width: 850px;
+}
+
+.my-dots {
+    bottom: -50px;
+}
+
+.my-dots .dot {
+    width: 10px;
+    height: 10px;
+}
+
+.rate-txt {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.client-thumb {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.my-carousel .side-btn {
+    width: 5%;
+}
+.faq-sec .line-l {
+    width: 30px;
+    height: 1.5px;
+    background: linear-gradient(to right, transparent, #7F27FF);
+}
+
+.faq-sec .line-r {
+    width: 30px;
+    height: 1.5px;
+    background: linear-gradient(to left, transparent, #7F27FF);
+}
+
+.faq-sec .faq-badge {
+    color: #7F27FF;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-color: #7F27FF;
+}
+
+.faq-sec .faq-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #7F27FF;
+}
+
+.faq-sec .faq-desc {
+    max-width: 550px;
+    font-size: 0.95rem;
+}
+
+.faq-box {
+    max-width: 850px;
+}
+.contact-sec .contact-bg-circle {
+    width: 300px;
+    height: 300px;
+    background-color: rgba(127, 39, 255, 0.04);
+    top: -100px;
+    right: -100px;
+    z-index: 1;
+}
+
+.contact-sec .line-l {
+    width: 30px;
+    height: 1.5px;
+    background: linear-gradient(to right, transparent, #7F27FF);
+}
+
+.contact-sec .line-r {
+    width: 30px;
+    height: 1.5px;
+    background: linear-gradient(to left, transparent, #7F27FF);
+}
+
+.contact-sec .contact-badge {
+    color: #7F27FF;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-color: #7F27FF;
+}
+
+.contact-sec .contact-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #7F27FF;
+}
+
+.contact-sec .contact-desc {
+    max-width: 550px;
+    font-size: 1rem;
+}
+
+.info-card .bg-purple {
+    background-color: #7F27FF;
+}
+
+.info-card .bg-dark-purple {
+    background-color: #320073;
+}
+
+.info-card .card-head {
+    font-size: 1.4rem;
+}
+
+.info-card .card-link {
+    font-size: 1.05rem;
+}
+
+.info-card .text-purple {
+    color: #7F27FF;
+}
+
+.info-card .text-dark-purple {
+    color: #320073;
+}
+.main-form-card .privacy-notice {
+    font-size: 11px;
+}
+.custom-footer {
+    background-color: #250156;
+}
+
+.custom-footer .footer-border {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.custom-footer .footer-social-btn {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1.1rem;
+    transition: color 0.2s ease;
+}
+
+.custom-footer .footer-social-btn:hover {
+    color: #ffffff;
+}
+
+#contact-form-section .form-control {
+    padding: 0.75rem 1rem;
+    border-color: #e9ecef;
+    font-size: 0.9rem;
+}
+
+#contact-form-section .form-control:focus {
+    border-color: #7F27FF;
+    box-shadow: 0 0 0 0.25rem rgba(127, 39, 255, 0.25);
+}
+
+#contact-form-section .btn-light i {
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+#contact-form-section .card {
+    transition: transform 0.2s ease-in-out;
+}
